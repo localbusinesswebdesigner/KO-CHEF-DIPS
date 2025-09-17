@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="description" content="KO CHEF DIPS - Authentic South African Street Food. Explore our menu, place orders, and contact us for the best kasi kotas in town!">
+  <meta name="keywords" content="Kasi Kota, KO CHEF DIPS">
+  <meta name="author" content="LocalBusinessWebdesign">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="https://i.ibb.co/7y3m0ZV/KO-CHEF-DIPS-Logo.png" type="image/x-icon">
+  <meta property="og:title" content="KO CHEF DIPS - Authentic Kasi Kotas">
+  <meta property="og:description" content="KO CHEF DIPS - Authentic South African Street Food. Explore our menu, place orders, and contact us for the best kasi kotas in town!">
+  <meta property="og:image" content="https://i.ibb.co/7y3m0ZV/KO-CHEF-DIPS-Logo.png">
+  <meta property="og:url" content="https://kochefdips.co.za">
+  <meta property="og:type" content="website">
+  <neta name="twitter:card" content="summary_large_image">
+  <neta name="twitter:title" content="KO CHEF DIPS - Authentic Kasi Kotas">
+    <neta name="twitter:description" content="KO CHEF DIPS - Authentic South African Street Food. Explore our menu, place orders, and contact us for the best kasi kotas in town!">
+    <neta name="twitter:image" content="https://i.ibb.co/7y3m0ZV/KO-CHEF-DIPS-Logo.png">
+        
+  <title>KO CHEF DIPS - Authentic Kasi Kotas</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #D4AF37; /* Gold */
+      --secondary: #2C3E50; /* Navy blue */
+      --accent: #E74C3C; /* Red accent */
+      --light: #F9F9F9; /* Light background */
+      --dark: #1A1A1A; /* Dark text */
+      --text: #333333; /* Main text */
+      --shadow: 0 4px 12px rgba(0,0,0,0.08);
+      --transition: all 0.3s ease;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background: var(--light);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+    
+    /* Header Styles */
+    header {
+      background: linear-gradient(135deg, var(--secondary) 0%, #1a2530 100%);
+      padding: 25px 20px;
+      text-align: center;
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+    
+    .logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .logo {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+    
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      color: white;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    
+    .business-name {
+      font-size: 3.2em;
+      color: var(--primary);
+      margin-top: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 800;
+    }
+    
+    header p {
+      font-size: 1.2em;
+      margin: 15px 0;
+      color: #eee;
+      font-weight: 400;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    /* Navigation */
+    nav {
+      background: white;
+      padding: 18px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      border-bottom: 2px solid var(--primary);
+    }
+    
+    nav a {
+      color: var(--secondary);
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1em;
+      transition: var(--transition);
+      padding: 10px 20px;
+      border-radius: 30px;
+      position: relative;
+    }
+    
+    nav a:hover {
+      color: var(--primary);
+    }
+    
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 5px;
+      left: 50%;
+      background: var(--primary);
+      transition: var(--transition);
+    }
+    
+    nav a:hover::after {
+      width: 70%;
+      left: 15%;
+    }
+    
+    /* Hero Section */
+    .hero {
+      background: url('https://d2j6dbq0eux0bg.cloudfront.net/images/60438028/2262153712.jpg') no-repeat center center/cover;
+      height: 65vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      padding: 30px;
+    }
+    
+    .hero h2 {
+      font-size: 3.2em;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+      color: white;
+      font-weight: 700;
+    }
+    
+    .hero p {
+      font-size: 1.4em;
+      margin-bottom: 40px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+      color: #eee;
+    }
+    
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--dark);
+      padding: 15px 40px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: var(--transition);
+      border: 2px solid var(--primary);
+      font-size: 1.1em;
+      box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    }
+    
+    .btn:hover {
+      background: transparent;
+      color: var(--primary);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    
+    /* Section Styles */
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+      position: relative;
+      font-size: 2.4em;
+      color: var(--secondary);
+      font-weight: 700;
+    }
+    
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 100px;
+      height: 4px;
+      background: var(--primary);
+      margin: 15px auto;
+      border-radius: 2px;
+    }
+    
+    /* Menu Styles */
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    .menu-item {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      border: 1px solid #eee;
+    }
+    
+    .menu-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+    }
+    
+    .menu-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px 12px 0 0;
+      display: block;
+    }
+
+    
+    .menu-content {
+      padding: 25px;
+    }
+    
+    .menu-content h3 {
+      font-size: 1.6em;
+      margin-bottom: 15px;
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    
+    .menu-content p {
+      margin-bottom: 15px;
+      color: #666;
+      line-height: 1.7;
+    }
+    
+    /* Order Form Styles */
+    #order {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 50px;
+      margin: 50px auto;
+      border: 1px solid #eee;
+    }
+    
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+    
+    .form-group {
+      margin-bottom: 25px;
+    }
+    
+    .form-group.full {
+      grid-column: 1 / span 2;
+    }
+    
+    form label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 600;
+      color: var(--secondary);
+      font-size: 1.1em;
+    }
+    
+    form input, form textarea, form select {
+      width: 100%;
+      padding: 16px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1em;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+    
+    form input:focus, form textarea:focus, form select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+    }
+    
+    form button {
+      grid-column: 1 / span 2;
+      background: var(--primary);
+      color: var(--dark);
+      border: none;
+      padding: 18px;
+      border-radius: 8px;
+      font-size: 1.2em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: var(--transition);
+      margin-top: 10px;
+    }
+    
+    form button:hover {
+      background: #c19b2c;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+    }
+    
+    /* Contact Styles */
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 40px;
+    }
+    
+    .contact-info {
+      background: #fff;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      border: 1px solid #eee;
+    }
+    
+    .contact-info h3 {
+      margin-bottom: 25px;
+      color: var(--secondary);
+      font-size: 1.6em;
+      font-weight: 600;
+    }
+    
+    .contact-detail {
+      display: flex;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+    
+    .contact-icon {
+      background: var(--primary);
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 20px;
+      font-size: 1.3em;
+      color: var(--dark);
+    }
+    
+    .contact-text p {
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+    
+    .contact-detail a {
+      color: var(--text);
+      text-decoration: none;
+      transition: var(--transition);
+      font-size: 1.1em;
+    }
+    
+    .contact-detail a:hover {
+      color: var(--primary);
+    }
+    
+    /* Footer Styles */
+    footer {
+      background: var(--secondary);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 80px;
+    }
+    
+    .social-links {
+      margin-bottom: 30px;
+    }
+    
+    .social-links a {
+      color: #fff;
+      font-size: 1.8em;
+      margin: 0 20px;
+      transition: var(--transition);
+      display: inline-block;
+    }
+    
+    .social-links a:hover {
+      color: var(--primary);
+      transform: translateY(-5px);
+    }
+    
+    footer p {
+      margin: 10px 0;
+      color: #ccc;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 900px) {
+      form {
+        grid-template-columns: 1fr;
+      }
+      
+      .form-group.full {
+        grid-column: 1;
+      }
+      
+      form button {
+        grid-column: 1;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2em;
+      }
+      
+      .business-name {
+        font-size: 2.5em;
+      }
+      
+      nav a {
+        display: inline-block;
+        margin: 8px 10px;
+        padding: 8px 15px;
+      }
+      
+      .hero h2 {
+        font-size: 2.4em;
+      }
+      
+      .menu-container {
+        grid-template-columns: 1fr;
+      }
+      
+      #order {
+        padding: 30px;
+      }
+      
+      .section-title {
+        font-size: 2em;
+      }
+    }
+    
+    /* Animation */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .fade-in {
+      animation: fadeIn 1s ease forwards; 
+    }
+    
+
+    
+    /* WhatsApp Floating Button */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: #FFF;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.5);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+    
+    .whatsapp-float:hover {
+      background-color: #128C7E;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <div class="logo"><i class="fas fa-utensils"></i></div>
+      <h1>Kasi Kota Store</h1>
+      <div class="business-name">KO CHEF DIPS</div>
+      <p>Authentic South African Street Food Made with Passion</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#menu"><i class="fas fa-utensils"></i> Menu</a>
+    <a href="#order"><i class="fas fa-shopping-cart"></i> Place Order</a>
+    <a href="#contact"><i class="fas fa-phone"></i> Contact</a>
+    <a href="#order"><i class="fas fa-info-circle"></i> About</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-content">
+      <h2>Experience the Taste of Authentic Kasi Flavors</h2>
+      <p>Crafted with tradition and served with pride by KO CHEF DIPS</p>
+      <a href="#order" class="btn">Order Now</a>
+    </div>
+  </div>
+
+<section id="menu">
+  <h2 class="section-title">Our Menu</h2>
+  <div class="menu-container">
+
+    <div class="menu-item fade-in">
+      <img class="menu-img" src="https://www.shutterstock.com/image-photo/kota-basic-south-african-popular-260nw-1191392554.jpg" alt="Classic Kota" loading="lazy">
+      <div class="menu-content">
+        <h3>Classic Kota</h3>
+        <p>Traditional kota filled with chips, polony, and cheese. A timeless favorite that never disappoints.</p>
+      </div>
+    </div>
+
+    <div class="menu-item fade-in">
+      <img class="menu-img" src="https://tb-static.uber.com/prod/image-proc/processed_images/34c1183a16ca418c87976488ef8831e3/2d4e7cf4d2551ffef127570d30eb6e87.jpeg" alt="Chicken Kota" loading="lazy">
+      <div class="menu-content">
+        <h3>Chicken Kota</h3>
+        <p>Kota stuffed with juicy fried chicken strips, melted cheese, and our signature sauces.</p>
+      </div>
+    </div>
+
+    <div class="menu-item fade-in">
+      <img class="menu-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7W0UPDrEnn6h8KWp62RN9w2XkIHXdfitHBg&s" alt="Beef Kota" loading="lazy">
+      <div class="menu-content">
+        <h3>Beef Kota</h3>
+        <p>Savory beef-filled kota with layers of golden chips and our special blend of spices.</p>
+      </div>
+    </div>
+
+    <div class="menu-item fade-in">
+      <img class="menu-img" src="https://taste.co.za/wp-content/uploads/2020/11/the-chef-style-kota.jpg" alt="Full House Kota" loading="lazy">
+      <div class="menu-content">
+        <h3>Full House Kota</h3>
+        <p>Fully loaded with chips, vienna, russians, polony, egg, and cheese. The ultimate feast.</p>
+      </div>
+    </div>
+
+    <div class="menu-item fade-in">
+      <img class="menu-img" src="https://www.bona.co.za/wp-content/uploads/2024/08/Snapinsta.app_448224206_1026705668903916_7875081684154373165_n_1080-850x671.jpg" alt="Vegetarian Delight" loading="lazy">
+      <div class="menu-content">
+        <h3>Vegetarian Delight</h3>
+        <p>A meat-free option packed with fresh vegetables, cheese, and our special sauce.</p>
+      </div>
+    </div>
+
+    <div class="menu-item fade-in">
+      <img class="menu-img" src="https://lh3.googleusercontent.com/40I6BfXs29ybMx9KBZGsBOYBXkXZYc4Y2pOo32G6AF4XShhWnD3VEkZ4W8iX65g0yXcUqIahFududEmDWGtECDpZ8zWFZRS0EjY-=s1500" alt="Double Stack Special" loading="lazy">
+      <div class="menu-content">
+        <h3>Double Stack Special</h3>
+        <p>Double the meat, double the cheese, double the flavor. For those with a big appetite.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <section id="order">
+    <h2 class="section-title">Place Your Order</h2>
+    <form action="https://formsubmit.co/lesodipuo3@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Kota Order from KO CHEF DIPS!">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="#thankyou">
+
+      <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Your full name">
+      </div>
+      
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone" required placeholder="Your phone number">
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Email (optional):</label>
+        <input type="email" id="email" name="email" placeholder="Your email address">
+      </div>
+      
+      <div class="form-group">
+        <label for="kota-type">Kota Type:</label>
+        <select id="kota-type" name="kota-type" required>
+          <option value="">Select a kota</option>
+          <option value="Classic Kota">Classic Kota</option>
+          <option value="Chicken Kota">Chicken Kota</option>
+          <option value="Beef Kota">Beef Kota</option>
+          <option value="Full House Kota">Full House Kota</option>
+          <option value="Vegetarian Delight">Vegetarian Delight</option>
+          <option value="Double Stack Special">Double Stack Special</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+      </div>
+      
+      <div class="form-group">
+        <label>Extras:</label>
+        <div>
+          <input type="checkbox" id="extra-cheese" name="extras" value="Extra Cheese">
+          <label for="extra-cheese" style="display: inline; font-weight: normal;">Extra Cheese</label>
+        </div>
+        <div>
+          <input type="checkbox" id="extra-sauce" name="extras" value="Extra Sauce">
+          <label for="extra-sauce" style="display: inline; font-weight: normal;">Extra Sauce</label>
+        </div>
+        <div>
+          <input type="checkbox" id="extra-spicy" name="extras" value="Extra Spicy">
+          <label for="extra-spicy" style="display: inline; font-weight: normal;">Extra Spicy</label>
+        </div>
+      </div>
+      
+      <div class="form-group full">
+        <label for="special-requests">Special Requests:</label>
+        <textarea id="special-requests" name="special-requests" rows="3" placeholder="Any special instructions for your order"></textarea>
+      </div>
+
+      <button type="submit"><i class="fas fa-paper-plane"></i> Send Order</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <div class="contact-text">
+            <p>Call us at:</p>
+            <a href="tel:+270691159832">069 115 9832</a>
+          </div>
+        </div>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <div class="contact-text">
+            <p>Order via WhatsApp:</p>
+            <a href="https://wa.me/270691159832">069 115 9832</a>
+          </div>
+        </div>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="contact-text">
+            <p>Email us at:</p>
+            <a href="mailto:lesodipuo3@gmail.com">lesodipuo3@gmail.com</a>
+          </div>
+        </div>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="contact-text">
+            <p>Visit us at:</p>
+            <a href="#">Kasi Location, South Africa</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-info">
+        <h3>Follow Us</h3>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <i class="fab fa-facebook-f"></i>
+          </div>
+          <div class="contact-text">
+            <p>Facebook:</p>
+            <a href="https://facebook.com/kochefdips" target="_blank">KO CHEF DIPS</a>
+          </div>
+        </div>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <div class="contact-text">
+            <p>Instagram:</p>
+            <a href="https://instagram.com/kochefdips" target="_blank">@kochefdips</a>
+          </div>
+        </div>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <i class="fab fa-tiktok"></i>
+          </div>
+          <div class="contact-text">
+            <p>TikTok:</p>
+            <a href="https://tiktok.com/@kochefdips" target="_blank">@kochefdips</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/270691159832" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://facebook.com/kochefdips" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://instagram.com/kochefdips" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://tiktok.com/@kochefdips" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/270691159832" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p>&copy; 2025 KO CHEF DIPS | All Rights Reserved</p>
+    <p>Design by <a href="https://localbusinesswebdesigner.github.io/" target="_blank" rel="noopener noreferrer">LocalBusinessWebdesign</a></p>
+  </footer>
+
+  <script>
+    // Simple animation for menu items
+    document.addEventListener('DOMContentLoaded', function() {
+      const menuItems = document.querySelectorAll('.menu-item');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.animation = 'fadeIn 1s ease forwards';
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      
+      menuItems.forEach(item => {
+        observer.observe(item);
+      });
+    });
+  </script>
+</body>
+</html>
